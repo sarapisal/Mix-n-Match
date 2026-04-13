@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(136, 195, 235);
+ 
+    font-family: 'Chango', cursive;
+    color: #bae3f0;
+}
+
+h3 {
+    text-align:center;
+    font-family: 'Chango', cursive; /* 'MyCustomFont' must match the name in step 2 */
+  }
+  h3 { color: rgb(28, 139, 212); }
+
+  h1 { color: #62a6e6; }  /* Sets color for all H1 headings */
+  h1 {   text-align:center;
+      font-family: 'Lime', cursive; /* 'MyCustomFont' must match the name in step 2 */
+      color: #f04e39;
+    }
+   
+    p{
+        text-align:center;
+    }
+
+    h2{
+        font-family: 'Lime', cursive; /* 'MyCustomFont' must match the name in step 2 */
+      color: #f04e39;
+    }
+    
+    .red{
+        text-align:center;
+        width: 700px;
+        height: 100px;
+        background-color: rgb(231, 85, 85);
+        margin: 0%;
+        display: block;
+    }
+
+@font-face {
+    font-family: 'Chango';
+    src: url('SourGummy-Italic-VariableFont_wdth\,wght.ttf'); /* Make sure this matches your filename exactly! */
+}
+  @font-face {
+    font-family: 'Lime';
+    src: url('CherryBombOne-Regular.ttf'); /* Make sure this matches your filename exactly! */
+  }
